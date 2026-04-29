@@ -1,0 +1,7 @@
+{
+  "eta": 0.15709695321700187,
+  "eval_metric": "rmse",
+  "max_depth": 6,
+  "objective": "reg:squarederror",
+  "tree_method": "hist"
+}

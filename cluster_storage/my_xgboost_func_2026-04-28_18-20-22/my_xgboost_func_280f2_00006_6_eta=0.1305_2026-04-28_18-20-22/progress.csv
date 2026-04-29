@@ -1,0 +1,2 @@
+eval-rmse,timestamp,checkpoint_dir_name,done,training_iteration,trial_id,date,time_this_iter_s,time_total_s,pid,hostname,node_ip,time_since_restore,iterations_since_restore
+1.9588801163272052,1777393323,,False,1,280f2_00006,2026-04-28_18-22-03,92.90011596679688,92.90011596679688,77456,Kajetandell,192.168.45.95,92.90011596679688,1
